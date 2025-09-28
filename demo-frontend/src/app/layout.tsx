@@ -16,12 +16,12 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "x402-flash | Lightning-Fast Micropayments for APIs",
+  title: "zap-x402 | Lightning-Fast Micropayments for APIs",
   description:
-    "Experience the future of API monetization with x402-flash. No settlement delays, sub-cent costs, and instant payment verification using Polygon Amoy testnet.",
+    "Experience the future of API monetization with zap-x402. No settlement delays, sub-cent costs, and instant payment verification using Polygon Amoy testnet.",
   keywords:
     "micropayments, API monetization, blockchain payments, x402, Polygon, web3",
-  authors: [{ name: "x402-flash team" }],
+  authors: [{ name: "zap-x402 team" }],
   viewport: "width=device-width, initial-scale=1",
   themeColor: "#3B82F6",
 };

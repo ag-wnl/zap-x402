@@ -20,7 +20,7 @@ import { polygonAmoy } from "viem/chains";
 
 const CHANNEL_MINI_COVER_ABI = parseAbi([
   // View functions
-  "function getChannelInfo(bytes16 channelId) view returns (tuple(address client, address server, address tokenAddress, uint256 deposit, uint256 lastClaimedAmount, uint256 expiry, bool isActive))",
+  "function getChannelInfo(bytes16 channelId) view returns (address, address, address, uint256, uint256, uint256, bool)",
   "function getBondBalance(address client, address tokenAddress) view returns (uint256)",
   "function getServerClaimableBonds(address server, address tokenAddress) view returns (uint256)",
 
@@ -77,13 +77,13 @@ export class ChannelMiniCoverClient {
     });
 
     return {
-      client: result.client,
-      server: result.server,
-      tokenAddress: result.tokenAddress,
-      deposit: result.deposit,
-      lastClaimedAmount: result.lastClaimedAmount,
-      expiry: result.expiry,
-      isActive: result.isActive,
+      client: result[0] as Hex,
+      server: result[1] as Hex,
+      tokenAddress: result[2] as Hex,
+      deposit: result[3],
+      lastClaimedAmount: result[4],
+      expiry: result[5],
+      isActive: result[6],
     };
   }
 

@@ -71,7 +71,7 @@ export function X402Demo() {
       const data = await response.json();
 
       if (response.status === 402) {
-        // This is the x402-flash working! Payment is required
+        // This is the zap-x402 working! Payment is required
         setPaymentStep("payment-required");
         setApiResponse({
           status: 402,
@@ -287,7 +287,7 @@ export function X402Demo() {
             Micropayments for APIs
           </h1>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
-            Experience the future of API monetization with x402-flash. No
+            Experience the future of API monetization with zap-x402. No
             settlement delays, sub-cent costs, and instant payment verification
             using Polygon Amoy testnet.
           </p>
@@ -315,7 +315,7 @@ export function X402Demo() {
                   )}
                 </div>
                 <p className="text-gray-600 text-lg">
-                  Select an endpoint to experience the x402-flash payment flow
+                  Select an endpoint to experience the zap-x402 payment flow
                 </p>
               </CardHeader>
               <CardContent className="space-y-8">
@@ -604,7 +604,7 @@ export function X402Demo() {
                   <div className="h-8 w-8 bg-gradient-to-r from-indigo-500 to-purple-600 rounded-lg flex items-center justify-center">
                     <Zap className="h-4 w-4 text-white" />
                   </div>
-                  How x402-flash Works
+                  How zap-x402 Works
                 </CardTitle>
                 <p className="text-gray-600">
                   Ultra-fast micropayments without blockchain settlement delays
@@ -658,7 +658,7 @@ export function X402Demo() {
                         </div>
                         <div className="pt-2">
                           <h4 className="font-semibold text-gray-800 text-lg mb-1">
-                            Flash Payment
+                            Zap Payment
                           </h4>
                           <p className="text-gray-600">
                             Instant payment verification using pre-funded escrow

@@ -42,7 +42,7 @@ export function Header() {
               <div className="flex items-center gap-3">
                 <div>
                   <h1 className="text-2xl font-bold bg-gradient-to-r from-blue-600 via-purple-600 to-pink-600 bg-clip-text text-transparent">
-                    x402-flash
+                    zap-x402
                   </h1>
                   <p className="text-xs text-gray-500 font-medium">
                     Lightning Micropayments
@@ -57,25 +57,6 @@ export function Header() {
                 </Badge>
               </div>
             </div>
-
-            {/* GitHub Link */}
-            <Button
-              variant="ghost"
-              size="sm"
-              asChild
-              className="hidden md:flex hover:bg-gray-50 group"
-            >
-              <Link
-                href="https://github.com/sleepysort/x402-flash"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex items-center gap-2"
-              >
-                <Github className="h-4 w-4 group-hover:scale-110 transition-transform" />
-                <span className="text-sm font-medium">View on GitHub</span>
-                <ExternalLink className="h-3 w-3 opacity-50" />
-              </Link>
-            </Button>
           </div>
 
           {/* Right side - Network info, Wallet status, Connect button */}
