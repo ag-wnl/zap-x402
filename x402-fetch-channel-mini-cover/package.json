@@ -1,0 +1,26 @@
+{
+  "name": "x402-fetch-channel-mini-cover",
+  "version": "1.0.0",
+  "description": "Client library for x402 channel-mini-cover payment scheme",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch"
+  },
+  "keywords": [
+    "x402",
+    "payment",
+    "channel",
+    "blockchain"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "viem": "^2.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@types/node": "^20.0.0"
+  }
+}
